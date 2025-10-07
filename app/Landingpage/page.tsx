@@ -13,6 +13,7 @@ function page() {
 
   {/* BUNGKUS UNTUK TEKS SAMA FOTO IMUTQ */}
   <div className="flex items-center">
+    
     {/* TULISAN UTAMA */}
     <div className="ml-25 mt-[-55px]">
       <h1 className="text-white font-semibold text-3xl mt-20">
